@@ -1,0 +1,97 @@
+{
+  "blueprintId": "fallen_angel_statue",
+  "name": "Fallen Angel Statue",
+  "totalBlocks": 19173,
+  "materials": [
+    {
+      "blockId": "minecraft:smooth_stone",
+      "displayName": "Smooth Stone",
+      "variantKey": "",
+      "states": {},
+      "count": 6397,
+      "stacksLabel": "99 st + 61",
+      "color": "#a3a5a8",
+      "percentage": 33.36462734053096
+    },
+    {
+      "blockId": "minecraft:polished_andesite",
+      "displayName": "Polished Andesite",
+      "variantKey": "",
+      "states": {},
+      "count": 3302,
+      "stacksLabel": "51 st + 38",
+      "color": "#85888b",
+      "percentage": 17.22213529442445
+    },
+    {
+      "blockId": "minecraft:polished_blackstone",
+      "displayName": "Polished Blackstone",
+      "variantKey": "",
+      "states": {},
+      "count": 2891,
+      "stacksLabel": "45 st + 11",
+      "color": "#36333b",
+      "percentage": 15.078495801387367
+    },
+    {
+      "blockId": "minecraft:polished_blackstone_bricks",
+      "displayName": "Polished Blackstone Bricks",
+      "variantKey": "",
+      "states": {},
+      "count": 2671,
+      "stacksLabel": "41 st + 47",
+      "color": "#2f2c34",
+      "percentage": 13.931048870807908
+    },
+    {
+      "blockId": "minecraft:cracked_stone_bricks",
+      "displayName": "Cracked Stone Bricks",
+      "variantKey": "",
+      "states": {},
+      "count": 1507,
+      "stacksLabel": "23 st + 35",
+      "color": "#76787c",
+      "percentage": 7.860011474469306
+    },
+    {
+      "blockId": "minecraft:polished_diorite",
+      "displayName": "Polished Diorite",
+      "variantKey": "",
+      "states": {},
+      "count": 1002,
+      "stacksLabel": "15 st + 42",
+      "color": "#c4c5c7",
+      "percentage": 5.226099202002817
+    },
+    {
+      "blockId": "minecraft:basalt",
+      "displayName": "Basalt",
+      "variantKey": "",
+      "states": {},
+      "count": 868,
+      "stacksLabel": "13 st + 36",
+      "color": "#525158",
+      "percentage": 4.527199707922599
+    },
+    {
+      "blockId": "minecraft:polished_basalt",
+      "displayName": "Polished Basalt",
+      "variantKey": "",
+      "states": {},
+      "count": 409,
+      "stacksLabel": "6 st + 25",
+      "color": "#616068",
+      "percentage": 2.133208157304543
+    },
+    {
+      "blockId": "minecraft:ochre_froglight",
+      "displayName": "Ochre Froglight",
+      "variantKey": "",
+      "states": {},
+      "count": 126,
+      "stacksLabel": "1 st + 62",
+      "color": "#f5e19a",
+      "percentage": 0.6571741511500547
+    }
+  ]
+}

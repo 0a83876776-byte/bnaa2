@@ -1,0 +1,117 @@
+{
+  "sourceFileName": "ChDqfBXeGvARbmdz.litematic",
+  "sourceFormat": "litematic",
+  "totalBlocks": 19173,
+  "enclosingSize": [
+    144,
+    144,
+    80
+  ],
+  "occupiedSize": [
+    136,
+    134,
+    72
+  ],
+  "exactMatchBlocks": 17770,
+  "stateMappedBlocks": 1403,
+  "idMappedBlocks": 0,
+  "fallbackBlocks": 0,
+  "entitiesCount": 0,
+  "tileEntitiesCount": 0,
+  "airHandlingNote": "minecraft:air, cave_air, void_air, and structure_void are excluded from required material counts and encoded as -1 empty slots in Bedrock .mcstructure.",
+  "entries": [
+    {
+      "javaBlockId": "minecraft:smooth_stone",
+      "bedrockBlockId": "minecraft:smooth_stone",
+      "javaStates": {},
+      "bedrockStates": {},
+      "count": 6397,
+      "status": "exact",
+      "note": "Direct 1:1 native match in Minecraft Bedrock 1.21+."
+    },
+    {
+      "javaBlockId": "minecraft:polished_andesite",
+      "bedrockBlockId": "minecraft:polished_andesite",
+      "javaStates": {},
+      "bedrockStates": {},
+      "count": 3302,
+      "status": "exact",
+      "note": "Direct 1:1 native match in Minecraft Bedrock 1.21+."
+    },
+    {
+      "javaBlockId": "minecraft:polished_blackstone",
+      "bedrockBlockId": "minecraft:polished_blackstone",
+      "javaStates": {},
+      "bedrockStates": {},
+      "count": 2891,
+      "status": "exact",
+      "note": "Direct 1:1 native match in Minecraft Bedrock 1.21+."
+    },
+    {
+      "javaBlockId": "minecraft:polished_blackstone_bricks",
+      "bedrockBlockId": "minecraft:polished_blackstone_bricks",
+      "javaStates": {},
+      "bedrockStates": {},
+      "count": 2671,
+      "status": "exact",
+      "note": "Direct 1:1 native match in Minecraft Bedrock 1.21+."
+    },
+    {
+      "javaBlockId": "minecraft:cracked_stone_bricks",
+      "bedrockBlockId": "minecraft:cracked_stone_bricks",
+      "javaStates": {},
+      "bedrockStates": {},
+      "count": 1507,
+      "status": "exact",
+      "note": "Direct 1:1 native match in Minecraft Bedrock 1.21+."
+    },
+    {
+      "javaBlockId": "minecraft:polished_diorite",
+      "bedrockBlockId": "minecraft:polished_diorite",
+      "javaStates": {},
+      "bedrockStates": {},
+      "count": 1002,
+      "status": "exact",
+      "note": "Direct 1:1 native match in Minecraft Bedrock 1.21+."
+    },
+    {
+      "javaBlockId": "minecraft:basalt",
+      "bedrockBlockId": "minecraft:basalt",
+      "javaStates": {
+        "axis": "x"
+      },
+      "bedrockStates": {
+        "pillar_axis": "x"
+      },
+      "count": 868,
+      "status": "state_mapped",
+      "note": "Native Bedrock 1.21+ block ID; converted Java state (axis=x → pillar_axis=x)."
+    },
+    {
+      "javaBlockId": "minecraft:polished_basalt",
+      "bedrockBlockId": "minecraft:polished_basalt",
+      "javaStates": {
+        "axis": "x"
+      },
+      "bedrockStates": {
+        "pillar_axis": "x"
+      },
+      "count": 409,
+      "status": "state_mapped",
+      "note": "Native Bedrock 1.21+ block ID; converted Java state (axis=x → pillar_axis=x)."
+    },
+    {
+      "javaBlockId": "minecraft:ochre_froglight",
+      "bedrockBlockId": "minecraft:ochre_froglight",
+      "javaStates": {
+        "axis": "y"
+      },
+      "bedrockStates": {
+        "pillar_axis": "y"
+      },
+      "count": 126,
+      "status": "state_mapped",
+      "note": "Native Bedrock 1.21+ block ID; converted Java state (axis=y → pillar_axis=y)."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "index": 1,
+  "id": "fallen_angel_statue",
+  "name": "Fallen Angel Statue",
+  "category": "Statues",
+  "fileName": "ChDqfBXeGvARbmdz.litematic",
+  "sourceFormat": "litematic",
+  "size": [
+    136,
+    134,
+    72
+  ],
+  "enclosingSize": [
+    144,
+    144,
+    80
+  ],
+  "totalBlocks": 19173,
+  "uniqueMaterials": 9,
+  "description": "136×134×72 Minecraft blueprint with 19,173 blocks across 9 block types.",
+  "importedAt": "2026-12-04T19:01:55.638Z"
+}

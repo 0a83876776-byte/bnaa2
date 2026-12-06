@@ -1,0 +1,5 @@
+{
+  "name": "HoloPrint 3D — The Giant Warden",
+  "description": "Interactive 3D Minecraft Bedrock HoloPrint and .mcstructure blueprint viewer for The Giant Warden with layer slicing, hologram modes, 2D slice plans, and block material manifests.",
+  "requestFramePermissions": []
+}

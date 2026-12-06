@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "engine": "Universal Blueprint Builder (HoloPrint 1.2.5 Extended)",
+  "updatedAt": "2026-12-05T18:17:38.268Z",
+  "blueprintCount": 2,
+  "blueprints": [
+    {
+      "index": 0,
+      "id": "the_giant_warden",
+      "name": "THE GIANT WARDEN",
+      "category": "Statues",
+      "size": [
+        36,
+        54,
+        12
+      ],
+      "totalBlocks": 3802,
+      "uniqueMaterials": 13,
+      "sourceFormat": "mcpack",
+      "folder": "01_the_giant_warden"
+    },
+    {
+      "index": 1,
+      "id": "fallen_angel_statue",
+      "name": "Fallen Angel Statue",
+      "category": "Statues",
+      "size": [
+        136,
+        134,
+        72
+      ],
+      "totalBlocks": 19173,
+      "uniqueMaterials": 9,
+      "sourceFormat": "litematic",
+      "folder": "02_fallen_angel_statue"
+    }
+  ]
+}
